@@ -4,7 +4,7 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 ## Progress
 
-- **Day 1 (12 Dec 2026):** Variables, data types, input/output, f-strings, conditions, functions and `return` — 5/5 exercises completed in day1.py
+- **Day 1 (12 Dec 2026):** Variables, data types, input/output, f-strings, conditions, functions and `return` — 5/5 exercises completed ([`day1.py`](day1.py))
 
 ## What I am learning
 
