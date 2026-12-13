@@ -1,2 +1,22 @@
-# python-placement-practice
+# Python Placement Practice
+
 My Python learning journey for software placement — core Python, OOP, APIs, SQL and problem solving, one day at a time.
+
+## Progress
+
+- **Day 1 (12 Dec 2026):** Variables, data types, input/output, f-strings, conditions, functions and `return` — 5/5 exercises completed in day1.py
+
+## What I am learning
+
+- Core Python and problem solving
+- Object-oriented programming (OOP)
+- APIs and JSON
+- SQL and SQLite
+- FastAPI
+
+## About me
+
+Muhammad Sameer — BS Software Engineering student at Virtual University of Pakistan, based in Dera Ghazi Khan.
+
+- Portfolio: https://muhammad-sameer.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/muhammad-sameer-360464276
