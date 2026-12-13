@@ -6,7 +6,7 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 1 (12 Dec 2026):** Variables, data types, input/output, f-strings, conditions, functions and `return` — 5/5 exercises completed ([`day1.py`](day1.py))
 
-- - **Day 2 (13 Dec 2026):** Loops (`for`/`range`), lists, indexing, `append()`/`len()` — 5/5 exercises completed ([`day2.py`](day2.py))
+- **Day 2 (13 Dec 2026):** Loops (`for`/`range`), lists, indexing, `append()`/`len()` — 5/5 exercises completed ([`day2.py`](day2.py))
 
 ## What I am learning
 
@@ -22,3 +22,4 @@ Muhammad Sameer — BS Software Engineering student at Virtual University of Pak
 
 - Portfolio: https://muhammad-sameer.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/muhammad-sameer-360464276
+
