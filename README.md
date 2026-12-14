@@ -8,6 +8,8 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 2 (13 Dec 2026):** Loops (`for`/`range`), lists, indexing, `append()`/`len()` — 5/5 exercises completed ([`day2.py`](day2.py))
 
+- **Day 3 (14 Dec 2026):** Dictionaries, key-value pairs, `.items()`, `.values()`, `.get()` — 5/5 exercises completed (`day3.py`)
+
 ## What I am learning
 
 - Core Python and problem solving
