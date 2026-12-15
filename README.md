@@ -10,6 +10,8 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 3 (14 Dec 2026):** Dictionaries, key-value pairs, `.items()`, `.values()`, `.get()` — 5/5 exercises completed (`day3.py`)
 
+- **Day 4 (15 Dec 2026):** Strings, indexing, `.lower()`, `in`, reverse with `[::-1]`, palindrome — 5/5 exercises completed (`day4.py`)
+
 ## What I am learning
 
 - Core Python and problem solving
