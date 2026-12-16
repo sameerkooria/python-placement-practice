@@ -8,9 +8,12 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 2 (13 Dec 2026):** Loops (`for`/`range`), lists, indexing, `append()`/`len()` — 5/5 exercises completed ([`day2.py`](day2.py))
 
-- **Day 3 (14 Dec 2026):** Dictionaries, key-value pairs, `.items()`, `.values()`, `.get()` — 5/5 exercises completed (`day3.py`)
+- **Day 3 (14 Dec 2026):** Dictionaries, key-value pairs, `.items()`, `.values()`, `.get()` — 5/5 exercises completed (([`day3.py`](`day3.py`))
 
-- **Day 4 (15 Dec 2026):** Strings, indexing, `.lower()`, `in`, reverse with `[::-1]`, palindrome — 5/5 exercises completed (`day4.py`)
+
+- **Day 4 (15 Dec 2026):** Strings, indexing, `.lower()`, `in`, reverse with `[::-1]`, palindrome — 5/5 exercises completed (([`day4.py`](`day4.py`))
+
+- **Day 5 (16 Dec 2026):** Sets, tuples, unique values, intersection, duplicate check — 5/5 exercises completed (([`day5.py`](`day5.py`))
 
 ## What I am learning
 
