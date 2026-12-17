@@ -15,6 +15,8 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 5 (16 Dec 2026):** Sets, tuples, unique values, intersection, duplicate check — 5/5 exercises completed ([`day5.py`](day5.py))
 
+- **Day 6 (17 Dec 2026):** Sorting, `sorted()`, list comprehension, filtering with `if` — 5/5 exercises completed ([day6.py](day6.py))
+
 ## What I am learning
 
 - Core Python and problem solving
