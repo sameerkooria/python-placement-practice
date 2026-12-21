@@ -17,6 +17,8 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 6 (17 Dec 2026):** Sorting, `sorted()`, list comprehension, filtering with `if` — 5/5 exercises completed ([day6.py](day6.py))
 
+- **Day 7 (21 Dec 2026):** Error handling, `try`/`except`, `ValueError`, `KeyError`, `ZeroDivisionError`, safe functions — 5/5 exercises completed ([day7.py](day7.py))
+
 ## What I am learning
 
 - Core Python and problem solving
