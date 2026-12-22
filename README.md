@@ -5,7 +5,7 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 ## Progress
 
 - **Day 1 (12 Dec 2026):** Variables, data types, input/output, f-strings, conditions, functions and `return` — 5/5 exercises completed ([`day1.py`](day1.py))
-- 
+  
 - **Day 2 (13 Dec 2026):** Loops (`for`/`range`), lists, indexing, `append()`/`len()` — 5/5 exercises completed ([`day2.py`](day2.py))
 
 - **Day 3 (14 Dec 2026):** Dictionaries, key-value pairs, `.items()`, `.values()`, `.get()` — 5/5 exercises completed ([`day3.py`](day3.py))
