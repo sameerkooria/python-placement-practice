@@ -19,6 +19,8 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 7 (21 Dec 2026):** Error handling, `try`/`except`, `ValueError`, `KeyError`, `ZeroDivisionError`, safe functions — 5/5 exercises completed ([day7.py](day7.py))
 
+- **Day 8 (22 Dec 2026):** File handling, `open()` with `"r"`/`"w"`/`"a"`, line-by-line reading, `FileNotFoundError` — 5/5 exercises completed ([day8.py](day8.py))
+
 ## What I am learning
 
 - Core Python and problem solving
