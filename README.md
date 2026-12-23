@@ -21,6 +21,9 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 8 (22 Dec 2026):** File handling, `open()` with `"r"`/`"w"`/`"a"`, line-by-line reading, `FileNotFoundError` — 5/5 exercises completed ([day8.py](day8.py))
 
+- **Day 9 (23 Dec 2026):** Modules, `import math`, `from...import`, `random`, `datetime`, own `helpers.py` module — 5/5 exercises completed ([day9.py](day9.py))
+
+
 ## What I am learning
 
 - Core Python and problem solving
