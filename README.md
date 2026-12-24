@@ -23,6 +23,7 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 9 (23 Dec 2026):** Modules, `import math`, `from...import`, `random`, `datetime`, own `helpers.py` module — 5/5 exercises completed ([day9.py](day9.py))
 
+- **Day 10 (24 Dec 2026):** OOP basics, class and object, `__init__`, `self`, methods `total()` and `show()` — 5/5 exercises completed ([day10.py](day10.py))
 
 ## What I am learning
 
