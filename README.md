@@ -25,6 +25,8 @@ My Python learning journey for software placement — core Python, OOP, APIs, SQ
 
 - **Day 10 (24 Dec 2026):** OOP basics, class and object, `__init__`, `self`, methods `total()` and `show()` — 5/5 exercises completed ([day10.py](day10.py))
 
+- **Day 11 (26 Dec 2026):** Inheritance, child class `Syrup(Medicine)`, `super().__init__`, method override, `isinstance()` — 5/5 exercises completed ([day11.py](day11.py))
+
 ## What I am learning
 
 - Core Python and problem solving
